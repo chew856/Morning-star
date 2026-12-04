@@ -15,6 +15,17 @@ export const siteConfig = {
     full: "These templates are provided for general informational purposes and are not legal advice. Review them with a qualified professional and adapt them to your local laws before use.",
     short: "Templates are for general information only and are not legal advice. Review with a qualified professional and adapt to your local laws before use.",
   },
+  /** The organization that publishes the library. Its logo appears in the header and footer. */
+  organization: {
+    name: "Morning Star Exchange Inc.",
+    shortName: "Morning Star Exchange",
+    url: "https://morningstarexchange.ca",
+    /** Logo for light backgrounds and its light version for dark backgrounds (under /public). */
+    logo: "/brand/morning-star-exchange-logo.png",
+    logoOnDark: "/brand/morning-star-exchange-logo-light.png",
+    /** Intrinsic size of both logo files, in pixels. */
+    logoSize: { width: 577, height: 281 },
+  },
   /** Folder (under /public) where generated PDF and Word files live. */
   downloadsPath: "/downloads",
 } as const;

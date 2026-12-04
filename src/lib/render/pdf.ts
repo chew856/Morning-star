@@ -14,13 +14,13 @@ const MARGIN_TOP = 54;
 const MARGIN_BOTTOM = 66; // room for the footer
 const CONTENT_W = PAGE_W - MARGIN_X * 2;
 
-const INK = rgb(0.13, 0.19, 0.18);
-const MUTED = rgb(0.36, 0.4, 0.39);
-const PRIMARY = rgb(0.114, 0.361, 0.337); // #1D5C56
-const MARIGOLD = rgb(0.89, 0.655, 0.184); // #E3A72F
-const RULE = rgb(0.55, 0.57, 0.56);
-const TINT = rgb(0.965, 0.937, 0.859); // manila tint
-const HEADER_FILL = rgb(0.902, 0.937, 0.929);
+const INK = rgb(0.122, 0.106, 0.122); // #1F1B1F
+const MUTED = rgb(0.353, 0.322, 0.353); // #5A525A
+const PRIMARY = rgb(0.310, 0.263, 0.310); // #4F434F plum
+const GOLD = rgb(0.639, 0.604, 0.447); // #A39A72 logo gold
+const RULE = rgb(0.561, 0.529, 0.561); // #8F878F
+const TINT = rgb(0.949, 0.937, 0.894); // #F2EFE4 gold tint
+const HEADER_FILL = rgb(0.929, 0.910, 0.929); // #EDE8ED plum tint
 
 interface Fonts {
   regular: PDFFont;
@@ -375,7 +375,7 @@ export async function renderFormPdf(form: FormTemplate): Promise<Uint8Array> {
 
   // Title block
   L.page.drawRectangle({ x: 0, y: PAGE_H - 10, width: PAGE_W, height: 10, color: PRIMARY });
-  L.page.drawRectangle({ x: 0, y: PAGE_H - 13, width: PAGE_W, height: 3, color: MARIGOLD });
+  L.page.drawRectangle({ x: 0, y: PAGE_H - 13, width: PAGE_W, height: 3, color: GOLD });
   L.text("[Organization Name]  |  [Address]  |  [Phone]  |  [Website]", MARGIN_X, L.y - 6, 8.5, fonts.regular, MUTED);
   L.y -= 18;
   for (const line of wrap(form.title, fonts.bold, 20, CONTENT_W)) {

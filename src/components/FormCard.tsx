@@ -5,7 +5,7 @@ import { CategoryIcon } from "./CategoryIcon";
 import { DownloadButtons } from "./DownloadButtons";
 
 /**
- * A form shown as a file folder: manila category tab on top, the sheet below.
+ * A form shown as a file folder: gold category tab on top, the sheet below.
  * `compact` is used inside the chat panel.
  */
 export function FormCard({
@@ -24,12 +24,12 @@ export function FormCard({
   return (
     <article className="flex h-full flex-col">
       <div className="folder-tab inline-flex max-w-[85%] items-center gap-1.5 self-start px-3 py-1 text-[0.8rem] font-semibold text-ink">
-        <CategoryIcon id={form.category} size={16} className="shrink-0 text-pine" />
+        <CategoryIcon id={form.category} size={16} className="shrink-0 text-plum" />
         <span className="truncate">{category.label}</span>
       </div>
       <div className={`flex flex-1 flex-col rounded-[0_var(--radius-paper)_var(--radius-paper)_var(--radius-paper)] border border-rule-strong bg-sheet ${compact ? "p-4" : "p-5"}`}>
-        <H className={`font-display font-semibold text-ink ${compact ? "text-base" : "text-lg"}`}>
-          <Link href={`/forms/${form.slug}`} className="underline decoration-rule-strong decoration-1 underline-offset-4 hover:decoration-pine hover:text-pine">
+        <H className={`font-display font-medium text-ink ${compact ? "text-base" : "text-lg"}`}>
+          <Link href={`/forms/${form.slug}`} className="underline decoration-rule-strong decoration-1 underline-offset-4 hover:decoration-plum hover:text-plum">
             {form.title}
           </Link>
         </H>
@@ -37,7 +37,7 @@ export function FormCard({
         {!compact && (
           <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Tags">
             {tags.slice(0, 4).map((t) => (
-              <li key={t} className="rounded-[3px] bg-pine-tint px-2 py-0.5 text-xs font-medium text-pine-dark">
+              <li key={t} className="rounded-[3px] bg-plum-tint px-2 py-0.5 text-xs font-medium text-plum-dark">
                 {t}
               </li>
             ))}

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function AssistantPage() {
   return (
     <div className="mx-auto max-w-5xl px-5 pt-12 sm:px-8">
-      <h1 className="text-4xl font-semibold">Ask the assistant</h1>
+      <h1 className="text-4xl font-medium">Ask the assistant</h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">
         Tell it about your situation in your own words. It searches only this library and shows the forms with download
         buttons. It can&apos;t give legal advice.

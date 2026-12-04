@@ -84,7 +84,7 @@ export function ChatPanel({
                       type="button"
                       onClick={() => send(ex)}
                       disabled={pending}
-                      className="w-full rounded-[4px] border border-rule-strong bg-sheet px-3 py-2.5 text-left text-sm hover:border-pine hover:bg-pine-tint"
+                      className="w-full rounded-[4px] border border-rule-strong bg-sheet px-3 py-2.5 text-left text-sm hover:border-plum hover:bg-plum-tint"
                     >
                       {ex}
                     </button>
@@ -98,7 +98,7 @@ export function ChatPanel({
         {messages.map((m) =>
           m.role === "user" ? (
             <div key={m.id} className="flex justify-end">
-              <p className="on-dark max-w-[85%] whitespace-pre-wrap rounded-[10px_10px_2px_10px] bg-pine px-4 py-2.5 text-sheet">
+              <p className="on-dark max-w-[85%] whitespace-pre-wrap rounded-[10px_10px_2px_10px] bg-plum px-4 py-2.5 text-sheet">
                 <span className="sr-only">You said: </span>
                 {m.content}
               </p>
@@ -120,7 +120,7 @@ export function ChatPanel({
               )}
               {m.kind === "no_match" && (
                 <p className="text-sm">
-                  <Link href="/" className="font-semibold text-pine underline underline-offset-4">
+                  <Link href="/" className="font-semibold text-plum underline underline-offset-4">
                     Browse every form by category
                   </Link>
                 </p>
@@ -140,13 +140,13 @@ export function ChatPanel({
         )}
 
         {error && (
-          <div role="alert" className="rounded-[4px] border border-ink bg-manila/60 px-4 py-3 text-sm">
+          <div role="alert" className="rounded-[4px] border border-ink bg-gold-tint/60 px-4 py-3 text-sm">
             <p>{error}</p>
             <div className="mt-2 flex flex-wrap gap-4">
-              <button type="button" onClick={retry} className="min-h-10 font-semibold text-pine underline underline-offset-4">
+              <button type="button" onClick={retry} className="min-h-10 font-semibold text-plum underline underline-offset-4">
                 Try again
               </button>
-              <Link href="/" className="inline-flex min-h-10 items-center font-semibold text-pine underline underline-offset-4">
+              <Link href="/" className="inline-flex min-h-10 items-center font-semibold text-plum underline underline-offset-4">
                 Search the library instead
               </Link>
             </div>
@@ -174,12 +174,12 @@ export function ChatPanel({
             rows={compact ? 2 : 3}
             maxLength={1000}
             placeholder="e.g. We need parents to sign off before a field trip"
-            className="min-h-12 w-full resize-none rounded-[4px] border-2 border-ink bg-sheet px-3 py-2 text-[0.98rem] placeholder:text-ink-soft/80 focus:outline-3 focus:outline-offset-2 focus:outline-pine"
+            className="min-h-12 w-full resize-none rounded-[4px] border-2 border-ink bg-sheet px-3 py-2 text-[0.98rem] placeholder:text-ink-soft/80 focus:outline-3 focus:outline-offset-2 focus:outline-plum"
           />
           <button
             type="submit"
             disabled={pending || !draft.trim()}
-            className="on-dark flex min-h-12 min-w-12 shrink-0 items-center justify-center gap-2 rounded-[4px] bg-pine px-3 font-semibold text-sheet hover:bg-pine-dark disabled:cursor-not-allowed disabled:bg-rule-strong"
+            className="on-dark flex min-h-12 min-w-12 shrink-0 items-center justify-center gap-2 rounded-[4px] bg-plum px-3 font-semibold text-sheet hover:bg-plum-dark disabled:cursor-not-allowed disabled:bg-rule-strong"
           >
             <PaperPlaneRightIcon size={20} weight="fill" aria-hidden="true" />
             <span className={compact ? "sr-only" : ""}>Send</span>
@@ -194,7 +194,7 @@ export function ChatPanel({
                 reset();
                 inputRef.current?.focus();
               }}
-              className="inline-flex min-h-9 items-center gap-1 font-semibold text-pine hover:underline"
+              className="inline-flex min-h-9 items-center gap-1 font-semibold text-plum hover:underline"
             >
               <ArrowCounterClockwiseIcon size={14} aria-hidden="true" /> Start over
             </button>

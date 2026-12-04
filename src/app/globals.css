@@ -1,35 +1,38 @@
 @import "tailwindcss";
 
 /*
- * Design system
- * paper    #F6F4EC  page background (warm ledger paper, never pure white)
- * sheet    #FDFCF8  form sheets and cards
- * ink      #1D2A28  text
- * ink-soft #4A5654  secondary text (7:1 on paper)
- * pine     #1F5A4E  actions, links, headings accents
- * marigold #E3A72F  folder tabs, highlights (never used for text)
- * manila   #F1E4C0  folder-tab fill
- * rule     #D8D3C4  hairlines
+ * Design system, matched to Morning Star Exchange (morningstarexchange.ca)
+ * paper      #F6F6F6  page background (her light-grey sections)
+ * sheet      #FFFFFF  cards, header, form sheets
+ * ink        #1F1B1F  text
+ * ink-soft   #5A525A  secondary text (7:1 on paper)
+ * plum       #4F434F  actions, links, footer band (her brand colour)
+ * plum-dark  #2F272F  hero panel, hover
+ * gold       #A39A72  the "EXCHANGE" gold from her logo: rules, tabs (never text)
+ * gold-deep  #6E6544  gold when it has to be readable text
+ * gold-tint  #F2EFE4  folder-tab fill
+ * rule       #E0DCE0  hairlines
  */
 @theme {
-  --color-paper: #f6f4ec;
-  --color-sheet: #fdfcf8;
-  --color-ink: #1d2a28;
-  --color-ink-soft: #4a5654;
-  --color-pine: #1f5a4e;
-  --color-pine-dark: #163f37;
-  --color-pine-tint: #e2ebe6;
-  --color-marigold: #e3a72f;
-  --color-manila: #f1e4c0;
-  --color-manila-dark: #e6d29e;
-  --color-rule: #d8d3c4;
-  --color-rule-strong: #b9b3a2;
+  --color-paper: #f6f6f6;
+  --color-sheet: #ffffff;
+  --color-ink: #1f1b1f;
+  --color-ink-soft: #5a525a;
+  --color-plum: #4f434f;
+  --color-plum-dark: #2f272f;
+  --color-plum-tint: #ede8ed;
+  --color-gold: #a39a72;
+  --color-gold-light: #d6cba0;
+  --color-gold-deep: #6e6544;
+  --color-gold-tint: #f2efe4;
+  --color-gold-line: #d9d1b4;
+  --color-rule: #e0dce0;
+  --color-rule-strong: #b8afb8;
 
-  --font-display: "Bitter", Georgia, "Times New Roman", serif;
-  --font-sans: "Public Sans Variable", "Public Sans", "Segoe UI", Roboto, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-display: "Lora Variable", "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "Montserrat Variable", "Montserrat", Arial, sans-serif;
 
-  --radius-paper: 3px;
+  --radius-paper: 4px;
 }
 
 @layer base {
@@ -47,23 +50,23 @@
   h2,
   h3 {
     font-family: var(--font-display);
-    letter-spacing: -0.01em;
+    font-weight: 500;
     line-height: 1.2;
   }
   a {
     color: inherit;
   }
   :focus-visible {
-    outline: 3px solid var(--color-pine);
+    outline: 3px solid var(--color-plum);
     outline-offset: 2px;
     border-radius: 2px;
   }
   .on-dark :focus-visible,
   .on-dark:focus-visible {
-    outline-color: var(--color-marigold);
+    outline-color: var(--color-gold-light);
   }
   ::selection {
-    background: var(--color-manila);
+    background: var(--color-gold-tint);
   }
 }
 
@@ -81,8 +84,8 @@
 /* Folder tab on form cards: the library's one signature element. */
 .folder-tab {
   position: relative;
-  background: var(--color-manila);
-  border: 1px solid var(--color-manila-dark);
+  background: var(--color-gold-tint);
+  border: 1px solid var(--color-gold-line);
   border-bottom: none;
   border-radius: 6px 10px 0 0;
 }
@@ -91,4 +94,35 @@
 .write-line {
   border-bottom: 1px solid var(--color-rule-strong);
   min-height: 1.6rem;
+}
+
+/* Small uppercase label, Montserrat with wide tracking, as in her site's nav. */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* "— EXCHANGE —": the gold rules either side of a label, borrowed from her logo. */
+.gold-rules {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+.gold-rules::before,
+.gold-rules::after {
+  content: "";
+  width: 2rem;
+  height: 1px;
+  background: var(--color-gold);
+}
+
+/* Button lettering, as on her site's buttons. */
+.btn-label {
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
 }

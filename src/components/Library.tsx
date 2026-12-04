@@ -78,7 +78,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
             checked={filters.categories.includes(c.id)}
             onChange={() => setFilters((f) => ({ ...f, categories: toggle<CategoryId>(f.categories, c.id) }))}
             count={facetCount("categories", c.id)}
-            icon={<CategoryIcon id={c.id} size={17} className="text-pine" />}
+            icon={<CategoryIcon id={c.id} size={17} className="text-plum" />}
           >
             {c.label}
           </FilterOption>
@@ -137,7 +137,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
         <label htmlFor="library-search" className="mb-2 block font-semibold text-ink">
           Search forms
         </label>
-        <div className="flex items-stretch overflow-hidden rounded-[4px] border-2 border-ink bg-sheet focus-within:outline focus-within:outline-3 focus-within:outline-offset-2 focus-within:outline-pine">
+        <div className="flex items-stretch overflow-hidden rounded-[4px] border-2 border-ink bg-sheet focus-within:outline focus-within:outline-3 focus-within:outline-offset-2 focus-within:outline-plum">
           <MagnifyingGlassIcon size={24} aria-hidden="true" className="ml-4 shrink-0 self-center text-ink-soft" />
           <input
             id="library-search"
@@ -166,7 +166,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
               key={ex}
               type="button"
               onClick={() => setFilters((f) => ({ ...f, query: ex }))}
-              className="min-h-9 rounded-[3px] px-2 font-medium text-pine underline decoration-rule-strong underline-offset-4 hover:decoration-pine"
+              className="min-h-9 rounded-[3px] px-2 font-medium text-plum underline decoration-rule-strong underline-offset-4 hover:decoration-plum"
             >
               {ex}
             </button>
@@ -185,7 +185,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
             <div className="border-t border-rule px-4 py-5">{filterPanel}</div>
           </details>
           <div className="hidden lg:block">
-            <h2 className="mb-5 flex items-center gap-2 font-display text-lg font-semibold">
+            <h2 className="mb-5 flex items-center gap-2 font-display text-lg font-medium">
               <FunnelIcon size={18} aria-hidden="true" /> Filter forms
             </h2>
             {filterPanel}
@@ -199,7 +199,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
               id="results-heading"
               ref={resultsHeading}
               tabIndex={-1}
-              className="font-display text-xl font-semibold focus:outline-none"
+              className="font-display text-xl font-medium focus:outline-none"
               aria-live="polite"
             >
               {results.length === docs.length && !anyActive
@@ -210,7 +210,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
               type="button"
               onClick={reset}
               disabled={!anyActive}
-              className="min-h-11 rounded-[4px] border border-ink px-4 text-sm font-semibold text-ink hover:bg-manila disabled:cursor-not-allowed disabled:border-rule disabled:text-ink-soft/70 disabled:hover:bg-transparent"
+              className="min-h-11 rounded-[4px] border border-ink px-4 text-sm font-semibold text-ink hover:bg-gold-tint disabled:cursor-not-allowed disabled:border-rule disabled:text-ink-soft/70 disabled:hover:bg-transparent"
             >
               Reset filters
             </button>
@@ -223,7 +223,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
                   <button
                     type="button"
                     onClick={c.remove}
-                    className="inline-flex min-h-9 items-center gap-1.5 rounded-[3px] border border-pine bg-pine-tint px-2.5 text-sm font-medium text-pine-dark hover:bg-manila"
+                    className="inline-flex min-h-9 items-center gap-1.5 rounded-[3px] border border-plum bg-plum-tint px-2.5 text-sm font-medium text-plum-dark hover:bg-gold-tint"
                     aria-label={`Remove filter: ${c.label}`}
                   >
                     {c.label}
@@ -244,7 +244,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
             </ul>
           ) : (
             <div className="mt-10 max-w-xl rounded-[4px] border border-dashed border-rule-strong bg-sheet p-8">
-              <h3 className="font-display text-lg font-semibold">No forms match those filters</h3>
+              <h3 className="font-display text-lg font-medium">No forms match those filters</h3>
               <p className="mt-2 text-ink-soft">
                 Try fewer tags or a shorter search. You can also describe what you need to the assistant and it will
                 suggest the closest forms.
@@ -253,13 +253,13 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
                 <button
                   type="button"
                   onClick={reset}
-                  className="min-h-11 rounded-[4px] bg-pine px-4 font-semibold text-sheet on-dark hover:bg-pine-dark"
+                  className="min-h-11 rounded-[4px] bg-plum px-4 font-semibold text-sheet on-dark hover:bg-plum-dark"
                 >
                   Reset filters
                 </button>
                 <Link
                   href={`/assistant${filters.query ? `?q=${encodeURIComponent(filters.query)}` : ""}`}
-                  className="inline-flex min-h-11 items-center rounded-[4px] border border-pine px-4 font-semibold text-pine hover:bg-pine-tint"
+                  className="inline-flex min-h-11 items-center rounded-[4px] border border-plum px-4 font-semibold text-plum hover:bg-plum-tint"
                 >
                   Ask the assistant
                 </Link>
@@ -298,14 +298,14 @@ function FilterOption({
   const empty = count === 0 && !checked;
   return (
     <label
-      className={`flex min-h-10 cursor-pointer items-center gap-2.5 rounded-[3px] px-1.5 text-[0.94rem] hover:bg-pine-tint ${
+      className={`flex min-h-10 cursor-pointer items-center gap-2.5 rounded-[3px] px-1.5 text-[0.94rem] hover:bg-plum-tint ${
         empty ? "text-ink-soft" : "text-ink"
-      } ${checked ? "bg-pine-tint font-semibold" : ""}`}
+      } ${checked ? "bg-plum-tint font-semibold" : ""}`}
     >
-      <input type="checkbox" checked={checked} onChange={onChange} className="h-4.5 w-4.5 shrink-0 accent-pine" />
+      <input type="checkbox" checked={checked} onChange={onChange} className="h-4.5 w-4.5 shrink-0 accent-plum" />
       {icon}
       <span className="flex-1">{children}</span>
-      <span className="font-mono text-xs text-ink-soft" aria-label={`${count} forms`}>
+      <span className="text-xs tabular-nums text-ink-soft" aria-label={`${count} forms`}>
         {count}
       </span>
     </label>

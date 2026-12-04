@@ -9,7 +9,7 @@ function Text({ children }: { children: string }) {
     <>
       {parts.map((p, i) =>
         /^\[[^\]]+\]$/.test(p) ? (
-          <mark key={i} className="rounded-[2px] bg-manila px-0.5 text-ink">
+          <mark key={i} className="rounded-[2px] bg-gold-tint px-0.5 text-ink">
             {p}
           </mark>
         ) : (
@@ -43,7 +43,7 @@ function Block({ block }: { block: FormBlock }) {
   switch (block.type) {
     case "heading":
       return (
-        <h3 className="mt-7 border-b-2 border-pine pb-1 font-display text-lg font-semibold text-pine first:mt-0">
+        <h3 className="mt-7 border-b-2 border-plum pb-1 font-display text-lg font-medium text-plum first:mt-0">
           <Text>{block.text}</Text>
         </h3>
       );
@@ -95,7 +95,7 @@ function Block({ block }: { block: FormBlock }) {
     case "list": {
       const L = block.ordered ? "ol" : "ul";
       return (
-        <L className={`mt-3 space-y-1.5 pl-6 text-[0.93rem] ${block.ordered ? "list-decimal" : "list-disc marker:text-pine"}`}>
+        <L className={`mt-3 space-y-1.5 pl-6 text-[0.93rem] ${block.ordered ? "list-decimal" : "list-disc marker:text-plum"}`}>
           {block.items.map((it, i) => (
             <li key={i}>
               <Text>{it}</Text>
@@ -116,7 +116,7 @@ function Block({ block }: { block: FormBlock }) {
               <thead>
                 <tr>
                   {block.columns.map((c, i) => (
-                    <th key={i} scope="col" className="border border-rule-strong bg-pine-tint px-2 py-1.5 font-semibold text-pine-dark">
+                    <th key={i} scope="col" className="border border-rule-strong bg-plum-tint px-2 py-1.5 font-semibold text-plum-dark">
                       {c || <span className="sr-only">Row label</span>}
                     </th>
                   ))}
@@ -124,7 +124,7 @@ function Block({ block }: { block: FormBlock }) {
               </thead>
               <tbody>
                 {rows.map((r, i) => (
-                  <tr key={i} className={/^total/i.test(r[0] ?? "") ? "bg-manila/60 font-semibold" : ""}>
+                  <tr key={i} className={/^total/i.test(r[0] ?? "") ? "bg-gold-tint/60 font-semibold" : ""}>
                     {r.map((c, j) => (
                       <td key={j} className="h-8 border border-rule-strong px-2 py-1">
                         <Text>{c}</Text>
@@ -144,7 +144,7 @@ function Block({ block }: { block: FormBlock }) {
         <div className="mt-5 space-y-6">
           {block.signers.map((s, i) => (
             <div key={i}>
-              <p className="text-sm font-semibold text-pine">{s}</p>
+              <p className="text-sm font-semibold text-plum">{s}</p>
               <div className="mt-6 grid grid-cols-[2fr_1fr] gap-6">
                 <div className="border-b border-ink pb-0.5 pt-4 text-xs text-ink-soft" />
                 <div className="border-b border-ink" />
@@ -166,16 +166,16 @@ function Block({ block }: { block: FormBlock }) {
 export function FormPreview({ form }: { form: FormTemplate }) {
   return (
     <div className="rounded-[var(--radius-paper)] border border-rule-strong bg-sheet px-5 py-7 shadow-[0_1px_0_#d8d3c4,0_10px_24px_-18px_rgba(29,42,40,0.35)] sm:px-10 sm:py-10">
-      <div className="h-1.5 bg-pine" aria-hidden="true" />
-      <div className="h-0.5 bg-marigold" aria-hidden="true" />
+      <div className="h-1.5 bg-plum" aria-hidden="true" />
+      <div className="h-0.5 bg-gold" aria-hidden="true" />
       <p className="mt-5 text-xs text-ink-soft">
         <Text>{"[Organization Name] | [Address] | [Phone] | [Website]"}</Text>
       </p>
       <p className="mt-3 font-display text-2xl font-bold text-ink sm:text-3xl" aria-hidden="true">
         {form.title}
       </p>
-      <p className="mt-1 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-pine">{getCategory(form.category).label}</p>
-      <p className="mt-5 border-l-[3px] border-pine bg-manila/50 px-4 py-3 text-[0.92rem] italic">
+      <p className="mt-1 eyebrow text-[0.68rem] text-plum">{getCategory(form.category).label}</p>
+      <p className="mt-5 border-l-[3px] border-plum bg-gold-tint/50 px-4 py-3 text-[0.92rem] italic">
         <span className="font-semibold not-italic">Purpose: </span>
         <Text>{form.purpose}</Text>
       </p>

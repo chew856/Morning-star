@@ -136,13 +136,20 @@ Chat messages are not stored by the site. When a key is set, they are sent to An
 
 ## Rename the library
 
-Change `name` (and optionally `tagline`, `description` and the disclaimer text) in `src/config/site.ts`, then run `npm run generate` so the PDF and Word files pick up the new name.
+Change `name` (and optionally `tagline`, `description`, the disclaimer text and `organization`) in `src/config/site.ts`, then run `npm run generate` so the PDF and Word files pick up the new name.
 
 ---
 
+## Branding
+
+The library is branded for **Morning Star Exchange** (https://morningstarexchange.ca), matching its website:
+
+- Logo: `public/brand/morning-star-exchange-logo.png` (light backgrounds) and `morning-star-exchange-logo-light.png` (the plum footer). Both are the Morning Star Exchange logo without the tagline, with a transparent background. The favicon (`src/app/icon.png`, `apple-icon.png`) is the dandelion from the logo.
+- Organization name, website and logo paths live in `siteConfig.organization` in `src/config/site.ts`. To use another logo, replace the two PNG files and update `logoSize`.
+- Palette (in `src/app/globals.css`): plum `#4F434F` (actions, footer), deep plum `#2F272F` (hero, top bar), the logo's antique gold `#A39A72` (rules, folder tabs; never body text), light grey `#F6F6F6` page with white cards. The PDF and Word files use the same plum and gold.
+- Type: Lora (headings) and Montserrat (body), as on the Morning Star site, self-hosted via Fontsource so builds need no font downloads. Navigation, buttons and small labels use uppercase, letter-spaced Montserrat; the gold rules either side of a label echo "— EXCHANGE —" in the logo.
+
 ## Design notes
 
-- Palette: paper `#F6F4EC`, ink `#1D2A28`, pine `#1F5A4E` (actions), marigold `#E3A72F` and manila `#F1E4C0` (folder tabs). Text meets WCAG AA contrast.
-- Type: Bitter (headings), Public Sans (body), IBM Plex Mono (small metadata), self-hosted via Fontsource, so builds need no font downloads.
-- Form cards are drawn as file folders with a category tab. Icons are Phosphor (duotone).
-- Keyboard accessible (skip link, visible focus, labelled controls, Escape closes the chat panel), works down to 360px wide, respects reduced-motion settings.
+- Form cards are drawn as file folders with a gold category tab. Icons are Phosphor (duotone).
+- Text meets WCAG AA contrast. Keyboard accessible (skip link, visible focus, labelled controls, Escape closes the chat panel), works down to 360px wide, respects reduced-motion settings.

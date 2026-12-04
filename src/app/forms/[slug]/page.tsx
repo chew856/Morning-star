@@ -33,7 +33,7 @@ export default async function FormPage({ params }: Props) {
   return (
     <div className="mx-auto max-w-6xl px-5 pt-8 sm:px-8">
       <nav aria-label="Breadcrumb" className="text-sm">
-        <Link href="/" className="inline-flex min-h-11 items-center gap-1.5 font-medium text-pine underline-offset-4 hover:underline">
+        <Link href="/" className="inline-flex min-h-11 items-center gap-1.5 font-medium text-plum underline-offset-4 hover:underline">
           <ArrowLeftIcon size={16} aria-hidden="true" /> All forms
         </Link>
         <span className="mx-2 text-ink-soft" aria-hidden="true">/</span>
@@ -47,19 +47,19 @@ export default async function FormPage({ params }: Props) {
 
       <header className="mt-4 max-w-3xl">
         <p className="folder-tab inline-flex items-center gap-1.5 px-3 py-1 text-sm font-semibold">
-          <CategoryIcon id={form.category} size={17} className="text-pine" />
+          <CategoryIcon id={form.category} size={17} className="text-plum" />
           {category.label}
         </p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">{form.title}</h1>
+        <h1 className="mt-4 text-3xl font-medium sm:text-4xl">{form.title}</h1>
         <p className="mt-3 text-lg text-ink-soft">{form.description}</p>
       </header>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_20rem]">
         <div className="order-2 min-w-0 lg:order-1">
-          <h2 className="mb-4 font-display text-xl font-semibold">Preview</h2>
+          <h2 className="mb-4 font-display text-xl font-medium">Preview</h2>
           <FormPreview form={form} />
           <p className="mt-3 text-sm text-ink-soft">
-            Highlighted <mark className="bg-manila px-0.5 text-ink">[placeholders]</mark> are where your organization adds
+            Highlighted <mark className="bg-gold-tint px-0.5 text-ink">[placeholders]</mark> are where your organization adds
             its own details. The Word file is fully editable.
           </p>
         </div>
@@ -67,7 +67,7 @@ export default async function FormPage({ params }: Props) {
         <aside className="order-1 min-w-0 lg:order-2">
           <div className="space-y-8 lg:sticky lg:top-6">
             <section aria-labelledby="download-heading" className="rounded-[4px] border border-rule-strong bg-sheet p-5">
-              <h2 id="download-heading" className="font-display text-lg font-semibold">
+              <h2 id="download-heading" className="font-display text-lg font-medium">
                 Download this form
               </h2>
               <p className="mt-1 mb-4 text-sm text-ink-soft">Free to use and adapt. Print the PDF or edit the Word file.</p>
@@ -75,7 +75,7 @@ export default async function FormPage({ params }: Props) {
             </section>
 
             <section aria-labelledby="when-heading">
-              <h2 id="when-heading" className="font-display text-lg font-semibold">
+              <h2 id="when-heading" className="font-display text-lg font-medium">
                 When to use this
               </h2>
               <p className="mt-2 text-[0.96rem] leading-relaxed">{form.whenToUse}</p>
@@ -94,7 +94,7 @@ export default async function FormPage({ params }: Props) {
                         <li key={t}>
                           <Link
                             href={`/?tag=${encodeURIComponent(t)}`}
-                            className="inline-flex min-h-8 items-center rounded-[3px] bg-pine-tint px-2 text-xs font-medium text-pine-dark hover:bg-manila"
+                            className="inline-flex min-h-8 items-center rounded-[3px] bg-plum-tint px-2 text-xs font-medium text-plum-dark hover:bg-gold-tint"
                           >
                             {t}
                           </Link>
@@ -119,7 +119,7 @@ export default async function FormPage({ params }: Props) {
 
       {related.length > 0 && (
         <section aria-labelledby="related-heading" className="mt-16 border-t border-rule pt-10">
-          <h2 id="related-heading" className="font-display text-2xl font-semibold">
+          <h2 id="related-heading" className="font-display text-2xl font-medium">
             Related forms
           </h2>
           <p className="mt-1 text-ink-soft">Forms that share tags with this one.</p>

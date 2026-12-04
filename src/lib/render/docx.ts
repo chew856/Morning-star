@@ -29,12 +29,12 @@ import { getCategory } from "@/lib/catalog/categories";
 import type { FormBlock, FormField, FormTemplate } from "@/lib/catalog/types";
 
 const FONT = "Calibri";
-const INK = "22302F";
-const MUTED = "5C6664";
-const PRIMARY = "1D5C56";
-const RULE = "8C918F";
-const TINT = "F6EFDB";
-const HEADER_FILL = "E6EFED";
+const INK = "1F1B1F";
+const MUTED = "5A525A";
+const PRIMARY = "4F434F";
+const RULE = "8F878F";
+const TINT = "F2EFE4";
+const HEADER_FILL = "EDE8ED";
 
 // US Letter with 0.75" margins → 7" content width = 10080 twips.
 const CONTENT_TWIPS = 10080;

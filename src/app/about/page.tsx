@@ -11,7 +11,7 @@ export default async function AboutPage() {
   const forms = await getAllForms();
   return (
     <div className="mx-auto max-w-3xl px-5 pt-12 sm:px-8">
-      <h1 className="text-4xl font-semibold">About the library</h1>
+      <h1 className="text-4xl font-medium">About the library</h1>
       <p className="mt-5 text-lg leading-relaxed">
         The {siteConfig.name} is a free collection of {forms.length} form templates written for small and mid-sized
         nonprofits: hiring and HR, volunteers, waivers and safety, media releases, donations, grants, finance, board
@@ -21,24 +21,24 @@ export default async function AboutPage() {
 
       <section
         aria-labelledby="disclaimer-heading"
-        className="mt-10 rounded-[4px] border-2 border-ink bg-manila/60 p-6"
+        className="mt-10 rounded-[4px] border-2 border-ink bg-gold-tint/60 p-6"
       >
-        <h2 id="disclaimer-heading" className="font-display text-xl font-semibold">
+        <h2 id="disclaimer-heading" className="font-display text-xl font-medium">
           Disclaimer
         </h2>
         <p className="mt-2 text-[1.05rem] leading-relaxed">{siteConfig.disclaimer.full}</p>
       </section>
 
       <section aria-labelledby="how-heading" className="mt-12">
-        <h2 id="how-heading" className="font-display text-2xl font-semibold">
+        <h2 id="how-heading" className="font-display text-2xl font-medium">
           How to use a template
         </h2>
-        <ol className="mt-4 list-decimal space-y-3 pl-6 leading-relaxed marker:font-semibold marker:text-pine">
+        <ol className="mt-4 list-decimal space-y-3 pl-6 leading-relaxed marker:font-semibold marker:text-plum">
           <li>Find a form by searching, filtering, or describing what you need to the assistant.</li>
           <li>Read the “When to use this” notes and preview the full form on its page.</li>
           <li>Download the Word file if you want to edit it, or the PDF if you want to print it as is.</li>
           <li>
-            Replace every <mark className="bg-manila px-0.5">[bracketed placeholder]</mark> with your organization’s
+            Replace every <mark className="bg-gold-tint px-0.5">[bracketed placeholder]</mark> with your organization’s
             details, and remove anything that does not apply.
           </li>
           <li>Have a qualified professional review it, especially waivers, agreements and employment letters.</li>
@@ -46,7 +46,7 @@ export default async function AboutPage() {
       </section>
 
       <section aria-labelledby="cats-heading" className="mt-12">
-        <h2 id="cats-heading" className="font-display text-2xl font-semibold">
+        <h2 id="cats-heading" className="font-display text-2xl font-medium">
           What is in the library
         </h2>
         <ul className="mt-4 divide-y divide-rule border-y border-rule">
@@ -54,13 +54,13 @@ export default async function AboutPage() {
             const n = forms.filter((f) => f.category === c.id).length;
             return (
               <li key={c.id}>
-                <Link href={`/?category=${c.id}`} className="flex min-h-14 items-center gap-3 py-3 hover:bg-pine-tint">
-                  <CategoryIcon id={c.id} size={22} className="shrink-0 text-pine" />
+                <Link href={`/?category=${c.id}`} className="flex min-h-14 items-center gap-3 py-3 hover:bg-plum-tint">
+                  <CategoryIcon id={c.id} size={22} className="shrink-0 text-plum" />
                   <span className="flex-1">
                     <span className="font-semibold">{c.label}</span>
                     <span className="block text-sm text-ink-soft">{c.description}</span>
                   </span>
-                  <span className="font-mono text-sm text-ink-soft">{n} {n === 1 ? "form" : "forms"}</span>
+                  <span className="text-sm text-ink-soft">{n} {n === 1 ? "form" : "forms"}</span>
                 </Link>
               </li>
             );
@@ -69,7 +69,7 @@ export default async function AboutPage() {
       </section>
 
       <section aria-labelledby="privacy" className="mt-12">
-        <h2 id="privacy" className="font-display text-2xl font-semibold">
+        <h2 id="privacy" className="font-display text-2xl font-medium">
           Privacy
         </h2>
         <p className="mt-3 leading-relaxed">

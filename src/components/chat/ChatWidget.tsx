@@ -47,8 +47,8 @@ export function ChatWidget() {
           aria-labelledby="chat-panel-title"
           className="fixed inset-x-0 bottom-0 z-40 flex h-[85dvh] flex-col border-t border-ink bg-paper shadow-[0_-12px_40px_-12px_rgba(29,42,40,0.35)] sm:inset-x-auto sm:bottom-24 sm:right-6 sm:h-[min(42rem,calc(100dvh-8rem))] sm:w-[26rem] sm:rounded-[6px] sm:border"
         >
-          <div className="flex items-center justify-between gap-2 border-b border-rule bg-manila/70 px-4 py-2.5 sm:rounded-t-[6px]">
-            <h2 id="chat-panel-title" className="font-display text-base font-semibold">
+          <div className="flex items-center justify-between gap-2 border-b border-rule bg-gold-tint/70 px-4 py-2.5 sm:rounded-t-[6px]">
+            <h2 id="chat-panel-title" className="font-display text-base font-medium">
               Find a form
             </h2>
             <div className="flex items-center">
@@ -84,7 +84,7 @@ export function ChatWidget() {
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-controls="chat-panel"
-        className={`on-dark fixed bottom-5 right-5 z-40 items-center gap-2 rounded-full border-2 border-sheet bg-pine px-5 py-3 font-semibold text-sheet shadow-[0_6px_20px_-6px_rgba(29,42,40,0.55)] hover:bg-pine-dark sm:right-6 sm:bottom-6 ${
+        className={`on-dark fixed bottom-5 right-5 z-40 items-center gap-2 rounded-full border-2 border-sheet bg-plum px-5 py-3 font-semibold text-sheet shadow-[0_6px_20px_-6px_rgba(29,42,40,0.55)] hover:bg-plum-dark sm:right-6 sm:bottom-6 ${
           open ? "hidden sm:inline-flex" : "inline-flex"
         }`}
       >
