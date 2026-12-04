@@ -46,7 +46,8 @@ const STOPWORDS = new Set(
   form forms template templates document documents doc paper paperwork sheet
   looking find help any also about all am i'm we're they're let's like make
   coming going come go this next week weekend today tomorrow day local
-  hello hi hey thanks thank ok okay yes no`
+  hello hi hey thanks thank ok okay yes no
+  program programs organization organisation nonprofit non-profit`
     .split(/\s+/)
     .filter(Boolean),
 );
@@ -206,8 +207,8 @@ const CONCEPTS: Record<string, string[]> = {
   photo: ["media", "release"],
   picture: ["photo", "media", "release"],
   video: ["media", "release"],
-  hire: ["hiring", "applicant", "offer", "onboarding"],
-  hiring: ["applicant", "offer", "onboarding"],
+  hire: ["hiring", "applicant", "application", "candidate"],
+  hiring: ["applicant", "application", "candidate"],
   employee: ["staff"],
   fire: ["termination"],
   fired: ["termination"],
