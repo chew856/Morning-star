@@ -1,0 +1,4 @@
+{
+  "$comment": "Append FormTemplate objects to `forms` for bulk imports (or generate this file with a script). Run `npm run validate` afterwards.",
+  "forms": []
+}

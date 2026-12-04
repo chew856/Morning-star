@@ -1,0 +1,40 @@
+{
+  "name": "nonprofit-form-library",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A free, searchable library of downloadable form templates for nonprofit organizations.",
+  "scripts": {
+    "generate": "tsx scripts/generate-files.ts",
+    "generate:if-missing": "tsx scripts/generate-files.ts --if-missing",
+    "predev": "npm run generate:if-missing",
+    "dev": "next dev",
+    "prebuild": "npm run generate",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate-catalog.ts",
+    "test": "tsx scripts/test-search.ts"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "docx": "^9.16.2",
+    "lucide-react": "^1.87.0",
+    "next": "^16.5.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
