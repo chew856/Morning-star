@@ -45,7 +45,8 @@ const STOPWORDS = new Set(
   was we were what when where which who whom why will with would you your yours
   form forms template templates document documents doc paper paperwork sheet
   looking find help any also about all am i'm we're they're let's like make
-  coming going come go this next week weekend today tomorrow day local`
+  coming going come go this next week weekend today tomorrow day local
+  hello hi hey thanks thank ok okay yes no`
     .split(/\s+/)
     .filter(Boolean),
 );
@@ -224,8 +225,6 @@ const CONCEPTS: Record<string, string[]> = {
   board: ["governance", "director"],
   recruitment: ["application", "recruit"],
   recruit: ["application"],
-  volunteer: ["volunteer"],
-  event: ["event", "registration"],
   reimburse: ["reimbursement", "expense"],
   buy: ["purchase"],
   sick: ["medical", "health"],
@@ -255,7 +254,8 @@ export function rankForms(index: IndexedDoc[], text: string): { terms: string[];
   // Rarer terms matter more (a word that matches every form tells us little).
   const df = new Map<string, number>();
   for (const term of expanded.keys()) {
-    df.set(term, index.filter((e) => termScore(e, term) > 0).length);
+    // Only count strong matches (title, keywords, tags, category, description).
+    df.set(term, index.filter((e) => termScore(e, term) >= FIELD_WEIGHTS.description).length);
   }
   const n = index.length;
 

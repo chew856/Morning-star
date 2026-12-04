@@ -17,9 +17,9 @@ const CONTENT_W = PAGE_W - MARGIN_X * 2;
 const INK = rgb(0.13, 0.19, 0.18);
 const MUTED = rgb(0.36, 0.4, 0.39);
 const PRIMARY = rgb(0.114, 0.361, 0.337); // #1D5C56
-const ACCENT = rgb(0.71, 0.337, 0.184); // #B5562F
+const MARIGOLD = rgb(0.89, 0.655, 0.184); // #E3A72F
 const RULE = rgb(0.55, 0.57, 0.56);
-const TINT = rgb(0.957, 0.937, 0.902);
+const TINT = rgb(0.965, 0.937, 0.859); // manila tint
 const HEADER_FILL = rgb(0.902, 0.937, 0.929);
 
 interface Fonts {
@@ -375,14 +375,14 @@ export async function renderFormPdf(form: FormTemplate): Promise<Uint8Array> {
 
   // Title block
   L.page.drawRectangle({ x: 0, y: PAGE_H - 10, width: PAGE_W, height: 10, color: PRIMARY });
-  L.page.drawRectangle({ x: 0, y: PAGE_H - 13, width: PAGE_W, height: 3, color: ACCENT });
+  L.page.drawRectangle({ x: 0, y: PAGE_H - 13, width: PAGE_W, height: 3, color: MARIGOLD });
   L.text("[Organization Name]  |  [Address]  |  [Phone]  |  [Website]", MARGIN_X, L.y - 6, 8.5, fonts.regular, MUTED);
   L.y -= 18;
   for (const line of wrap(form.title, fonts.bold, 20, CONTENT_W)) {
     L.text(line, MARGIN_X, L.y - 20, 20, fonts.bold, INK);
     L.y -= 25;
   }
-  L.text(getCategory(form.category).label.toUpperCase(), MARGIN_X, L.y - 8, 7.5, fonts.bold, ACCENT);
+  L.text(getCategory(form.category).label.toUpperCase(), MARGIN_X, L.y - 8, 7.5, fonts.bold, PRIMARY);
   L.y -= 18;
 
   // Purpose statement in a tinted panel

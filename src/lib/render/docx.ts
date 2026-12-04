@@ -32,9 +32,8 @@ const FONT = "Calibri";
 const INK = "22302F";
 const MUTED = "5C6664";
 const PRIMARY = "1D5C56";
-const ACCENT = "B5562F";
 const RULE = "8C918F";
-const TINT = "F4EFE6";
+const TINT = "F6EFDB";
 const HEADER_FILL = "E6EFED";
 
 // US Letter with 0.75" margins → 7" content width = 10080 twips.
@@ -292,7 +291,7 @@ export async function renderFormDocx(form: FormTemplate): Promise<Buffer> {
     }),
     new Paragraph({ children: [run(form.title, { bold: true, size: 40 })], spacing: { after: 60 } }),
     new Paragraph({
-      children: [run(getCategory(form.category).label.toUpperCase(), { bold: true, size: 15, color: ACCENT })],
+      children: [run(getCategory(form.category).label.toUpperCase(), { bold: true, size: 15, color: PRIMARY })],
       spacing: { after: 200 },
     }),
     new Paragraph({

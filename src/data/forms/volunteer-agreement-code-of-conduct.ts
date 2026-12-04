@@ -11,7 +11,7 @@ const form: FormTemplate = {
   tags: ["People & Workers", "Policies & Compliance", "Ethics", "Onboarding", "Confidentiality", "Signature Required"],
   audience: ["Volunteers", "Administrators"],
   keywords: [
-    "volunteer agreement", "code of conduct", "volunteer rules", "volunteer policy",
+    "event volunteers", "new volunteers", "volunteers helping at an event", "volunteer agreement", "code of conduct", "volunteer rules", "volunteer policy",
     "expectations", "behavior", "volunteer handbook", "volunteer contract", "commitment",
     "boundaries", "volunteer orientation", "conduct policy", "volunteer responsibilities",
     "dress code", "harassment",

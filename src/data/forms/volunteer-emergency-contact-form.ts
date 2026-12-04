@@ -11,7 +11,7 @@ const form: FormTemplate = {
   tags: ["People & Workers", "Emergency", "Health & Medical", "Consent", "Recordkeeping", "Signature Required"],
   audience: ["Volunteers", "Administrators"],
   keywords: [
-    "emergency contact", "next of kin", "in case of emergency", "ICE", "volunteer info",
+    "event volunteers", "volunteer day", "emergency contact", "next of kin", "in case of emergency", "ICE", "volunteer info",
     "volunteer onboarding", "contact sheet", "allergies", "medical conditions", "doctor",
     "physician", "emergency care", "volunteer safety", "who to call", "medical authorization",
   ],

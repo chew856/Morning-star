@@ -11,7 +11,7 @@ const form: FormTemplate = {
   tags: ["People & Workers", "Time Tracking", "Recordkeeping", "Reporting", "Signature Required"],
   audience: ["Volunteers", "Administrators"],
   keywords: [
-    "timesheet", "time sheet", "volunteer hours", "hours log", "sign in", "sign out",
+    "volunteer shift", "event volunteers", "timesheet", "time sheet", "volunteer hours", "hours log", "sign in", "sign out",
     "service hours", "community service", "log hours", "track hours", "time log",
     "attendance", "volunteer log", "hours verification", "court ordered hours", "student service hours",
   ],

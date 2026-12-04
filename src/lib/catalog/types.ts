@@ -145,7 +145,7 @@ export interface FormTemplate {
 export interface Category {
   id: CategoryId;
   label: string;
-  /** Name of the lucide-react icon used for this category. */
+  /** Name of the Phosphor icon used for this category. */
   icon: string;
   description: string;
 }

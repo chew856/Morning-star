@@ -6,7 +6,7 @@ export const siteConfig = {
   name: "Community Nonprofit Resource Library",
   shortName: "Resource Library",
   tagline:
-    "Free, ready-to-use form templates for nonprofits. Search, preview and download — no sign-up, no contact needed.",
+    "Free, ready-to-use form templates for nonprofits. Search, preview and download them in PDF or Word. No sign-up needed.",
   description:
     "A free, searchable library of professional form templates for nonprofit organizations: HR, volunteers, waivers, donations, grants, finance, board governance and programs. Download as PDF or editable Word.",
   /** Optional public URL of the deployed site, used in metadata. */
