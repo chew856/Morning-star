@@ -1,4 +1,4 @@
-# Community Nonprofit Resource Library
+# Morning Star Exchange Form Library
 
 A free, searchable library of downloadable form templates for nonprofit organizations. Visitors can search or filter 30 professionally written forms (HR, volunteers, waivers, media releases, donations, grants, finance, board governance and program registration), preview each one in full, and download it as a **PDF** or an **editable Word (.docx)** file without signing up or contacting anyone. A chat assistant turns a plain-language description ("I'm running a kids' soccer day and need parents to sign off on injuries and photos") into the right forms, with download buttons.
 

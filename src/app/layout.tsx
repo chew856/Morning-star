@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: siteConfig.name,
     description: siteConfig.description,
     type: "website",
-    siteName: `${siteConfig.name} | ${siteConfig.organization.shortName}`,
+    siteName: siteConfig.name,
   },
 };
 

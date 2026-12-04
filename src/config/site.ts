@@ -3,8 +3,9 @@
  * page headers, metadata, the chat assistant and every generated PDF / Word file.
  */
 export const siteConfig = {
-  name: "Community Nonprofit Resource Library",
-  shortName: "Resource Library",
+  name: "Morning Star Exchange Form Library",
+  /** Shown beside the logo in the header, where the logo already says "Morning Star Exchange". */
+  shortName: "Form Library",
   tagline:
     "Free, ready-to-use form templates for nonprofits. Search, preview and download them in PDF or Word. No sign-up needed.",
   description:

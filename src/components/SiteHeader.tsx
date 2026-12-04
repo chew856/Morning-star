@@ -20,8 +20,8 @@ export function SiteHeader() {
         <Link href="/" className="flex min-w-0 items-center gap-4 no-underline sm:gap-5" aria-label={`${siteConfig.name}, home`}>
           <OrgLogo className="h-[4.5rem] w-auto shrink-0 sm:h-24" priority />
           <span aria-hidden="true" className="hidden h-14 w-px bg-gold sm:block" />
-          <span className="max-w-[13rem] font-display text-base font-medium leading-snug text-ink sm:text-lg">
-            {siteConfig.name}
+          <span className="font-display text-lg font-medium leading-snug text-ink sm:text-xl">
+            {siteConfig.shortName}
           </span>
         </Link>
         <NavLinks />
