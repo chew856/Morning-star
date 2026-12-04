@@ -176,7 +176,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
 
       <div className="mt-12 grid gap-10 lg:grid-cols-[17rem_1fr]">
         {/* Filters: sidebar on large screens, collapsible on small screens */}
-        <aside aria-label="Filters">
+        <aside aria-label="Filters" className="min-w-0">
           <details className="group rounded-[4px] border border-rule bg-sheet lg:hidden">
             <summary className="flex min-h-12 cursor-pointer items-center gap-2 px-4 font-semibold text-ink">
               <FunnelIcon size={18} aria-hidden="true" />
@@ -193,7 +193,7 @@ export function Library({ docs }: { docs: SearchDoc[] }) {
         </aside>
 
         {/* Results */}
-        <section aria-labelledby="results-heading">
+        <section aria-labelledby="results-heading" className="min-w-0">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-rule pb-4">
             <h2
               id="results-heading"
@@ -299,7 +299,7 @@ function FilterOption({
   return (
     <label
       className={`flex min-h-10 cursor-pointer items-center gap-2.5 rounded-[3px] px-1.5 text-[0.94rem] hover:bg-pine-tint ${
-        empty ? "text-ink-soft/70" : "text-ink"
+        empty ? "text-ink-soft" : "text-ink"
       } ${checked ? "bg-pine-tint font-semibold" : ""}`}
     >
       <input type="checkbox" checked={checked} onChange={onChange} className="h-4.5 w-4.5 shrink-0 accent-pine" />

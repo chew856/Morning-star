@@ -55,7 +55,7 @@ export default async function FormPage({ params }: Props) {
       </header>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_20rem]">
-        <div className="order-2 lg:order-1">
+        <div className="order-2 min-w-0 lg:order-1">
           <h2 className="mb-4 font-display text-xl font-semibold">Preview</h2>
           <FormPreview form={form} />
           <p className="mt-3 text-sm text-ink-soft">
@@ -64,7 +64,7 @@ export default async function FormPage({ params }: Props) {
           </p>
         </div>
 
-        <aside className="order-1 lg:order-2">
+        <aside className="order-1 min-w-0 lg:order-2">
           <div className="space-y-8 lg:sticky lg:top-6">
             <section aria-labelledby="download-heading" className="rounded-[4px] border border-rule-strong bg-sheet p-5">
               <h2 id="download-heading" className="font-display text-lg font-semibold">
